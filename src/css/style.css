@@ -1,0 +1,189 @@
+body {
+    margin: 0;
+    position: relative;
+}
+
+.planer {
+    width: 100%;
+    min-height: 100vh;
+    background-color: dimgray;
+    box-sizing: border-box;
+    padding: 40px;
+}
+
+.desk {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    gap: 20px;
+}
+
+.collumn {
+    width: calc((100% / 3) - 20px);
+    background-color: darkgrey;
+    border-radius: 15px;
+    box-sizing: border-box;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.collumn-title {
+    margin: 0;
+    color: black;
+    text-transform: uppercase;
+}
+
+.cards-container {
+    background-color: rgb(161, 161, 161);
+    box-sizing: border-box;
+    border-radius: 10px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    gap: 10px;
+}
+
+.card {
+    box-sizing: border-box;
+    padding: 15px;
+    border: 2px solid rgb(134, 134, 134);
+    background-color: rgb(209, 209, 209);
+    width: 100%;
+    border-radius: 5px;
+    position: relative;
+    overflow-wrap: break-word;
+    z-index: 0;
+}
+
+.new-card {
+    border-radius: 10px;
+    min-height: 80px;
+    padding: 0;
+    box-sizing: border-box;
+    border: 2px solid teal;
+    background-color: rgb(224, 224, 224);
+    position: relative;
+}
+
+.new-card-textarea {
+    resize: none;
+    width: 100%;
+    height: 100%;
+    padding: 15px;
+    box-sizing: border-box;
+    background-color: transparent;
+    border: none;
+    border-radius: 10px;
+}
+
+.new-card-textarea:focus {
+    outline: none;
+}
+
+._hidden {
+    display: none;
+}
+
+.delete-btn {
+    display: none;
+    width: 17px;
+    height: 17px;
+    padding: 0;
+    border: none;
+    background-color: transparent;
+    color: rgb(92, 92, 92);
+    cursor: pointer;
+    position: absolute;
+    right: 3px;
+    top: 3px;
+    z-index: 10;
+}
+
+.card:hover {
+    filter: brightness(105%);
+    cursor: grab;
+}
+
+.card:hover > .delete-btn {
+    display: block;
+}
+
+.card:active {
+    cursor: grabbing;
+}
+
+.dragged {
+    border: 2px solid teal;
+    cursor: grabbing;
+}
+
+.card:active > .delete-btn{
+    color: rgb(134, 134, 134);
+}
+
+.delete-btn:hover {
+    color: darkred;
+}
+
+.card-description {
+    margin: 0;
+}
+
+.add-btn {
+    height: 48px;
+    width: 100px;
+    border-radius: 5px;
+    border: none;
+    background-color :teal;
+    cursor: pointer;
+}
+
+.add-btn:hover {
+    filter: brightness(105%);
+}
+
+.add-btn:active {
+    filter: brightness(95%);
+}
+
+.cancel-btn {
+    width: 17px;
+    height: 17px;
+    padding: 0;
+    border: none;
+    background-color: transparent;
+    color: rgb(92, 92, 92);
+    cursor: pointer;
+}
+
+.cancel-btn:hover {
+    color: darkred;
+}
+
+.ok-btn {
+    position: absolute;
+    width: 25px;
+    height: 25px;
+    background-color: rgb(224, 224, 224);
+    border: 2px solid teal;
+    border-radius: 7px;
+    font-weight: bold;
+    font-size: 15px;
+    color: teal;
+    cursor: pointer;
+    right: 3px;
+    bottom: 3px;
+    text-align: center;
+    padding: 0;
+}
+
+.ok-btn:hover {
+    filter: brightness(105%);
+}
+
+.ok-btn:active {
+    filter: brightness(95%);
+}
